@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.1 — 2026-12-19
+
+- Bump `nocoo/base-ci` pinned actions from `v2026.26` to `v2026.27` (Node.js 26.15.1 for CVE-2026-143945).
+- Standardize `AGENTS.md` and CI workflow concurrency since `v0.1.0`.
+
 ## v0.1.0 — 2026-09-09
 
 - Native SwiftUI grid, customizable workspace regions and unified macOS window.
